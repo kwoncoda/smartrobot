@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Robot Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Smart Robot Dashboard</h1>
+      <p id="status-line">Loading</p>
+    </div>
+    <button id="stop-button" class="danger emergency">EMERGENCY STOP</button>
+  </header>
+
+  <main class="layout">
+    <section class="panel map-panel">
+      <div class="panel-title">
+        <h2>Field</h2>
+        <span id="field-status" class="field-status"></span>
+      </div>
+      <svg id="field-map" role="img" aria-label="Field map"></svg>
+    </section>
+
+    <section class="panel">
+      <h2>State</h2>
+      <div class="kv-grid">
+        <div><span>Mode</span><strong id="mode-value">-</strong></div>
+        <div><span>Serial</span><strong id="serial-value">-</strong></div>
+        <div><span>Serial Port</span><strong id="serial-port-value">-</strong></div>
+        <div><span>Ready Probe</span><strong id="ready-probe-value">-</strong></div>
+        <div><span>Last Probe</span><strong id="last-probe-value">-</strong></div>
+        <div><span>Last PRIZM RX</span><strong id="last-rx-value">-</strong></div>
+        <div><span>Active Command</span><strong id="active-command-value">-</strong></div>
+        <div><span>Collision</span><strong id="collision-value">-</strong></div>
+        <div><span>Stop Reason</span><strong id="stop-reason-value">-</strong></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Lidar</h2>
+      <div id="lidar-grid" class="metric-grid"></div>
+      <p id="lidar-warning" class="message warning-message"></p>
+      <div class="debug-block">
+        <h3>Lidar Calibration</h3>
+        <div id="lidar-config-view" class="small-grid"></div>
+        <p class="hint">Place an object in front and check which value decreases.</p>
+        <p class="hint">If F does not decrease, adjust angle_offset_deg or sector_deg.</p>
+        <p class="hint">If L/R is 999, check sector direction, min_distance_cm filtering, sector width, and object height.</p>
+      </div>
+      <div class="debug-block">
+        <h3>Angle Bins</h3>
+        <div id="angle-bin-grid" class="small-grid"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>PRIZM Sensors</h2>
+      <div class="kv-grid">
+        <div><span>TCRT</span><strong id="tcrt-value">000</strong></div>
+        <div><span>Front</span><strong id="sonic-front-value">999</strong></div>
+        <div><span>Back</span><strong id="sonic-back-value">999</strong></div>
+        <div><span>Left</span><strong id="sonic-left-value">999</strong></div>
+        <div><span>Right</span><strong id="sonic-right-value">999</strong></div>
+      </div>
+    </section>
+
+    <section class="panel command-panel">
+      <h2>Manual Test</h2>
+      <p id="busy-message" class="message"></p>
+      <div id="disabled-reasons" class="reason-list"></div>
+      <div id="command-buttons" class="button-grid"></div>
+      <p id="command-result" class="message"></p>
+    </section>
+
+    <section class="panel config-panel">
+      <div class="panel-title">
+        <h2>Config</h2>
+        <button id="save-config-button">Save</button>
+      </div>
+      <p id="port-restart-note" class="hint">Port changes are applied after restarting main.py.</p>
+      <textarea id="config-editor" spellcheck="false"></textarea>
+      <p id="config-result" class="message"></p>
+    </section>
+
+    <section class="panel log-panel">
+      <h2>PRIZM Logs</h2>
+      <pre id="prizm-log"></pre>
+    </section>
+
+    <section class="panel log-panel">
+      <h2>Pi Logs</h2>
+      <pre id="pi-log"></pre>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

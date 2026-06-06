@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "units": "mm",
+  "metadata": {
+    "source": "2025 제13회 공고 그림 1 전체 평면도(규격) + 그림 12 구성도",
+    "coordinate_system": { "origin": "bottom_left", "x": "right", "y": "up", "theta": "ccw_from_+x_deg" },
+    "note": "구역 너비 500, 벽 100, 벽 깊이 400. 좌측: 벽0|1구역100~600|벽600,700|2구역800~1300|벽1300,1400. 하단 동일(3·4구역). 빈공간 1500~2000. 우측(입고/출고 100 좌측 이동): 벽2000|입고2100~2600|벽2600,2700|출고2800~3300|벽3300. START 500x500 우하단(2900~3400). 검은 선: 1·3열 x350 세로600+가로1410(x350~1760), 2·4열 x1050 세로600, 입고 스텁 x2350·출고 스텁 x3050 길이300, 가로선 y700, 코리도어 y400~1000."
+  },
+  "field": { "size_x_mm": 3400, "size_y_mm": 1400, "kind": "arena", "estimated": false },
+  "start_finish": { "x_mm": 2900, "y_mm": 0, "w_mm": 500, "h_mm": 500, "label": "START/FINISH", "kind": "start_box", "estimated": false, "usable_for_localization": false },
+  "structures": [
+    { "id": "w_a1", "x_mm": 0, "y_mm": 1000, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_a2", "x_mm": 600, "y_mm": 1000, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_a3", "x_mm": 700, "y_mm": 1000, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_a4", "x_mm": 1300, "y_mm": 1000, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_a5", "x_mm": 1400, "y_mm": 1000, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_b1", "x_mm": 2000, "y_mm": 1000, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_b2", "x_mm": 2600, "y_mm": 1000, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_b3", "x_mm": 2700, "y_mm": 1000, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_b4", "x_mm": 3300, "y_mm": 1000, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_c1", "x_mm": 0, "y_mm": 0, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_c2", "x_mm": 600, "y_mm": 0, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_c3", "x_mm": 700, "y_mm": 0, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_c4", "x_mm": 1300, "y_mm": 0, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true },
+    { "id": "w_c5", "x_mm": 1400, "y_mm": 0, "w_mm": 100, "h_mm": 400, "kind": "wall", "estimated": true, "usable_for_localization": true }
+  ],
+  "zones": [
+    { "id": 1, "label": "1구역", "x_mm": 150, "y_mm": 1100, "w_mm": 400, "h_mm": 200, "kind": "label", "estimated": true, "usable_for_localization": false },
+    { "id": 2, "label": "2구역", "x_mm": 850, "y_mm": 1100, "w_mm": 400, "h_mm": 200, "kind": "label", "estimated": true, "usable_for_localization": false },
+    { "id": 3, "label": "3구역", "x_mm": 150, "y_mm": 100, "w_mm": 400, "h_mm": 200, "kind": "label", "estimated": true, "usable_for_localization": false },
+    { "id": 4, "label": "4구역", "x_mm": 850, "y_mm": 100, "w_mm": 400, "h_mm": 200, "kind": "label", "estimated": true, "usable_for_localization": false },
+    { "id": 5, "label": "입고구역", "x_mm": 2100, "y_mm": 1100, "w_mm": 500, "h_mm": 200, "kind": "label", "estimated": true, "usable_for_localization": false },
+    { "id": 6, "label": "출고구역", "x_mm": 2800, "y_mm": 1100, "w_mm": 500, "h_mm": 200, "kind": "label", "estimated": true, "usable_for_localization": false }
+  ],
+  "walls": [
+    { "x1_mm": 0, "y1_mm": 0, "x2_mm": 3400, "y2_mm": 0, "kind": "outer_wall", "estimated": false, "usable_for_localization": true },
+    { "x1_mm": 3400, "y1_mm": 0, "x2_mm": 3400, "y2_mm": 1400, "kind": "outer_wall", "estimated": false, "usable_for_localization": true },
+    { "x1_mm": 3400, "y1_mm": 1400, "x2_mm": 0, "y2_mm": 1400, "kind": "outer_wall", "estimated": false, "usable_for_localization": true },
+    { "x1_mm": 0, "y1_mm": 1400, "x2_mm": 0, "y2_mm": 0, "kind": "outer_wall", "estimated": false, "usable_for_localization": true }
+  ],
+  "floor_lines": [
+    { "x1_mm": 350, "y1_mm": 700, "x2_mm": 1760, "y2_mm": 700, "w_mm": 20, "kind": "floor_line", "role": "main_horizontal_1410", "estimated": true, "usable_for_localization": false },
+    { "x1_mm": 350, "y1_mm": 400, "x2_mm": 350, "y2_mm": 1000, "w_mm": 20, "kind": "floor_line", "role": "vertical_1_3_600", "estimated": true, "usable_for_localization": false },
+    { "x1_mm": 1050, "y1_mm": 400, "x2_mm": 1050, "y2_mm": 1000, "w_mm": 20, "kind": "floor_line", "role": "vertical_2_4_600", "estimated": true, "usable_for_localization": false },
+    { "x1_mm": 2350, "y1_mm": 700, "x2_mm": 2350, "y2_mm": 1000, "w_mm": 20, "kind": "floor_line", "role": "ipgo_stub_300", "estimated": true, "usable_for_localization": false },
+    { "x1_mm": 3050, "y1_mm": 700, "x2_mm": 3050, "y2_mm": 1000, "w_mm": 20, "kind": "floor_line", "role": "chulgo_stub_300", "estimated": true, "usable_for_localization": false }
+  ]
+}

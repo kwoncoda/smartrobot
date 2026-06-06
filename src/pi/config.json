@@ -1,0 +1,160 @@
+{
+  "field": {
+    "_note": "LEGACY (cm). Arena geometry is authoritative in field_map.json (mm, origin bottom-left). Kept only for validate_config back-compat; NOT used by the Field view. Do not confuse with the field_map coordinate system.",
+    "width_cm": 140,
+    "length_cm": 340,
+    "line_width_cm": 2,
+    "origin": "START_FINISH_CORNER"
+  },
+  "field_pose": {
+    "_note": "Robot initial/known pose in the field_map.json world frame (mm). Role split: config.json owns robot pose + sensor offsets (lidar.offset_x_cm/offset_y_cm/angle_offset_deg); field_map.json owns arena geometry.",
+    "x_mm": 3150,
+    "y_mm": 250,
+    "theta_deg": 90,
+    "confidence": "KNOWN",
+    "source": "known_start"
+  },
+  "areas": {
+    "_note": "LEGACY (cm, unfilled). Zones/START now live in field_map.json. Kept only for validate_config back-compat (areas.zones must remain a list).",
+    "start_finish": {
+      "x_cm": null,
+      "y_cm": null,
+      "width_cm": 50,
+      "length_cm": 50
+    },
+    "zones": [
+      {
+        "id": 1,
+        "x_cm": null,
+        "y_cm": null,
+        "width_cm": null,
+        "length_cm": null,
+        "entry_x_cm": null,
+        "entry_y_cm": null,
+        "approach_heading_deg": null
+      },
+      {
+        "id": 2,
+        "x_cm": null,
+        "y_cm": null,
+        "width_cm": null,
+        "length_cm": null,
+        "entry_x_cm": null,
+        "entry_y_cm": null,
+        "approach_heading_deg": null
+      },
+      {
+        "id": 3,
+        "x_cm": null,
+        "y_cm": null,
+        "width_cm": null,
+        "length_cm": null,
+        "entry_x_cm": null,
+        "entry_y_cm": null,
+        "approach_heading_deg": null
+      },
+      {
+        "id": 4,
+        "x_cm": null,
+        "y_cm": null,
+        "width_cm": null,
+        "length_cm": null,
+        "entry_x_cm": null,
+        "entry_y_cm": null,
+        "approach_heading_deg": null
+      },
+      {
+        "id": 5,
+        "x_cm": null,
+        "y_cm": null,
+        "width_cm": null,
+        "length_cm": null,
+        "entry_x_cm": null,
+        "entry_y_cm": null,
+        "approach_heading_deg": null
+      },
+      {
+        "id": 6,
+        "x_cm": null,
+        "y_cm": null,
+        "width_cm": null,
+        "length_cm": null,
+        "entry_x_cm": null,
+        "entry_y_cm": null,
+        "approach_heading_deg": null
+      }
+    ]
+  },
+  "robot": {
+    "width_cm": 32,
+    "length_cm": 38,
+    "front_overhang_cm": 8,
+    "fork_projection_cm": 8
+  },
+  "lidar": {
+    "offset_x_cm": 0,
+    "offset_y_cm": 3,
+    "angle_offset_deg": 0,
+    "invalid_distance_cm": 999,
+    "min_distance_cm": 15,
+    "max_distance_cm": 400,
+    "min_quality": 5,
+    "sector_deg": {
+      "F": [
+        -10,
+        10
+      ],
+      "FL": [
+        20,
+        50
+      ],
+      "FR": [
+        -50,
+        -20
+      ],
+      "L": [
+        80,
+        100
+      ],
+      "R": [
+        -100,
+        -80
+      ],
+      "B": [
+        170,
+        190
+      ],
+      "MIN": [
+        -35,
+        35
+      ]
+    }
+  },
+  "safety": {
+    "min_front_clearance_cm": 20,
+    "min_side_clearance_cm": 8,
+    "slow_front_distance_cm": 35,
+    "serial_timeout_ms": 1000,
+    "drive_command_ttl_ms": 500
+  },
+  "ports": {
+    "lidar": "/dev/ttyUSB0",
+    "prizm": "/dev/ttyUSB1"
+  },
+  "prizm": {
+    "baudrate": 9600,
+    "drive_power_limit": 35,
+    "drive_test_power": 20,
+    "drive_test_duration_sec": 1.0,
+    "turn_test_degree": 90,
+    "qr_timeout_ms": 4000
+  },
+  "qr_map": {
+    "2": 1,
+    "4": 2,
+    "5": 3,
+    "6": 4,
+    "8": 5,
+    "9": 6
+  }
+}
